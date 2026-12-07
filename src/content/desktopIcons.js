@@ -37,7 +37,16 @@ export const desktopIcons = [
     size: { w: 845, h: 579 },
     center: true,
   },
-  { id: 'experience', label: 'Experience', icon: 'experience', appId: 'experience' },
+  {
+    id: 'experience',
+    label: 'Experience',
+    icon: 'experience',
+    appId: 'experience',
+    windowTitle: 'Experience - Internet Explorer',
+    windowIcon: 'explorer',
+    size: { w: 840, h: 600 },
+    center: true,
+  },
   { id: 'community', label: 'Community', icon: 'empty-folder', appId: 'community' },
   { id: 'resume', label: 'Resume', icon: 'file', appId: 'resume' },
   {

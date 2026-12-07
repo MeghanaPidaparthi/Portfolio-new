@@ -1,0 +1,243 @@
+/* Browser frame (menu bar, address bar, status bar). Measured from the 840x600 design. */
+.browser {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #efebd8;
+  color: #000000;
+  font: 11px / 1.2 Tahoma, 'Noto Sans', sans-serif;
+}
+
+.browser-menubar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex: none;
+  align-items: stretch;
+  height: 27px;
+  padding-left: 3px;
+  background: #efebd8;
+}
+
+.browser-menu {
+  position: relative;
+  display: flex;
+}
+
+.browser-menu-button {
+  padding: 0 9px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: default;
+}
+
+.browser-menu-button:hover:not(:disabled),
+.browser-menu-button.is-open {
+  background: #316ac5;
+  color: #ffffff;
+}
+
+.browser-menu-button:disabled {
+  color: #aca899;
+}
+
+.browser-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  min-width: 150px;
+  flex-direction: column;
+  padding: 2px;
+  border: 1px solid #aca899;
+  background: #ffffff;
+  box-shadow: 2px 2px 3px rgb(0 0 0 / 35%);
+}
+
+.browser-dropdown-wide {
+  top: 100%;
+  right: 0;
+  left: -2px;
+}
+
+.browser-dropdown-right {
+  right: 0;
+  left: auto;
+}
+
+.browser-dropdown button {
+  position: relative;
+  padding: 4px 22px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: default;
+}
+
+.browser-dropdown button.is-checked::before {
+  position: absolute;
+  left: 8px;
+  content: '\2713';
+}
+
+.browser-dropdown button:hover {
+  background: #316ac5;
+  color: #ffffff;
+}
+
+.browser-flag {
+  display: block;
+  width: 38px;
+  height: 27px;
+  margin-left: auto;
+  background: #ffffff;
+}
+
+.browser-flag img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.browser-address {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  height: 27px;
+  padding: 0 0 0 6px;
+  border-top: 1px solid #d8d2bd;
+  box-shadow: inset 0 1px 0 #f9f7f0;
+  background: #efebd8;
+}
+
+.browser-address label {
+  padding: 0 2px;
+  color: #6f6c5f;
+  font-size: 11px;
+}
+
+.browser-address-box {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  height: 21px;
+  flex: 1;
+  align-items: center;
+  gap: 4px;
+  padding-left: 3px;
+  border: 1px solid #7f9db9;
+  background: #ffffff;
+}
+
+.browser-address-box img {
+  width: 16px;
+  height: 16px;
+}
+
+.browser-address-box input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  outline: 0;
+}
+
+.browser-drop {
+  display: grid;
+  width: 17px;
+  height: 17px;
+  margin-right: 1px;
+  place-items: center;
+  border: 0;
+  background: #c8dafb;
+}
+
+.browser-drop svg {
+  width: 9px;
+  height: 6px;
+}
+
+.browser-go {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+}
+
+.browser-go svg {
+  width: 17px;
+  height: 17px;
+}
+
+.browser-links {
+  position: relative;
+  align-self: stretch;
+  border-left: 1px solid #d8d2bd;
+  box-shadow: inset 1px 0 0 #f9f7f0;
+}
+
+.browser-links > button {
+  height: 100%;
+  padding: 0 12px 0 10px;
+  border: 0;
+  background: transparent;
+  color: #6f6c5f;
+  font: inherit;
+  font-size: 12px;
+}
+
+.browser-page {
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+  border-top: 1px solid #7f9db9;
+  border-bottom: 1px solid #959285;
+  background: #ffffff;
+  font-size: calc(11px * var(--page-scale, 1));
+}
+
+.browser-status {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  height: 27px;
+  padding: 0 6px;
+  font-size: 12px;
+}
+
+.browser-status img {
+  width: 16px;
+  height: 16px;
+}
+
+.browser-status span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .browser-links,
+  .browser-address label {
+    display: none;
+  }
+}

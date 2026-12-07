@@ -7,6 +7,8 @@
 @import "./apps/welcome/welcome.css";
 @import "./apps/notepad/notepad.css";
 @import "./apps/mail/mail.css";
+@import "./apps/browser/browser.css";
+@import "./apps/experience/experience.css";
 
 :root {
   font-family: var(--font-screen);

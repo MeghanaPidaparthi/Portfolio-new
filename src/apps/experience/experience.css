@@ -1,0 +1,243 @@
+/* The "my-experience.com" page. A small old-web page, built with em units so Format > text size works. */
+.site {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  background: #ffffff;
+  color: #000000;
+  font-family: Tahoma, Verdana, 'Noto Sans', sans-serif;
+  font-size: 1em;
+  line-height: 1.45;
+}
+
+.site a,
+.site button {
+  font: inherit;
+}
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(90deg, #ffffff 0%, #8fa8ea 22%, #6b8ce0 100%);
+}
+
+.site-brand {
+  padding: 8px 14px 0;
+  color: #ffffff;
+  font: italic 700 2.7em / 1.1 'Trebuchet MS', 'Noto Sans', sans-serif;
+  text-shadow: 0 1px 2px rgb(20 50 140 / 50%);
+}
+
+.site-brand sup {
+  margin-left: 2px;
+  color: #ff8a1f;
+  font-size: 0.4em;
+  font-style: normal;
+  text-shadow: none;
+}
+
+.site-crumb {
+  padding: 5px 8px;
+  background: #5a7cd6;
+  font-size: 0.95em;
+  font-weight: 700;
+}
+
+.site-crumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-columns {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 150px minmax(0, 1fr) 190px;
+  gap: 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-direction: column;
+  padding-top: 6px;
+  background: #f0f0f0;
+}
+
+.site-nav a,
+.site-nav button {
+  padding: 4px 10px;
+  border: 0;
+  border-bottom: 1px solid #d9d9d9;
+  background: none;
+  color: #000000;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.site-nav a:hover,
+.site-nav button:hover {
+  background: #e2e8f8;
+  color: #1a4fc0;
+}
+
+.site-main {
+  padding: 12px 18px 24px;
+}
+
+.site-headline {
+  margin: 0 0 4px;
+  color: #7b9be0;
+  font: 400 2.6em / 1.1 'Trebuchet MS', 'Noto Sans', sans-serif;
+}
+
+.site-intro,
+.site-role {
+  margin: 0 0 12px;
+  color: #333333;
+}
+
+.site-role {
+  color: #1a4fc0;
+  font-weight: 700;
+}
+
+.site-meta {
+  margin: 0 0 4px;
+  color: #666666;
+}
+
+.site-section {
+  margin-top: 16px;
+}
+
+.site-section h2 {
+  margin: 0 0 10px;
+  padding: 3px 10px;
+  background: linear-gradient(90deg, #8aa5e8, #ffffff);
+  color: #ffffff;
+  font-size: 0.95em;
+}
+
+.site-story {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.site-story p {
+  margin: 0 0 3px;
+}
+
+.site-tile {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #aebfe9;
+  border-radius: 3px;
+  background: linear-gradient(#e6edfb, #b9c9ef);
+  color: #3a5cb5;
+  font: 700 1.3em 'Trebuchet MS', sans-serif;
+}
+
+.site a.site-story-title {
+  color: #1a4fc0;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.site-story-text {
+  margin: 0 0 8px;
+}
+
+.site-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-list li {
+  position: relative;
+  margin-bottom: 7px;
+  padding-left: 16px;
+}
+
+.site-list li::before {
+  position: absolute;
+  left: 2px;
+  color: #6b8ce0;
+  content: '\25B8';
+}
+
+.site-aside {
+  margin: 12px 14px 0 0;
+  align-self: start;
+  border: 1px solid #aebfe9;
+  border-radius: 6px;
+  background: #eef2fc;
+}
+
+.site-aside h3 {
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 5px 5px 0 0;
+  background: #8aa5e8;
+  color: #ffffff;
+  font-size: 0.95em;
+}
+
+.site-aside dl {
+  margin: 0;
+  padding: 8px 10px;
+}
+
+.site-aside dt {
+  color: #666666;
+}
+
+.site-aside dd {
+  margin: 0 0 8px;
+  color: #1a4fc0;
+  font-weight: 700;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding: 8px 12px;
+  background: #6b8ce0;
+  color: #ffffff;
+  font-size: 0.95em;
+}
+
+.site-footer button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .site-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-nav {
+    flex-flow: row wrap;
+    padding: 0;
+  }
+
+  .site-nav a,
+  .site-nav button {
+    border-right: 1px solid #d9d9d9;
+  }
+
+  .site-aside {
+    margin: 0 12px 12px;
+  }
+}
