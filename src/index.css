@@ -11,6 +11,7 @@
 @import "./apps/experience/experience.css";
 @import "./apps/resume/resume.css";
 @import "./apps/projects/projects.css";
+@import "./apps/pictures/pictures.css";
 
 :root {
   font-family: var(--font-screen);

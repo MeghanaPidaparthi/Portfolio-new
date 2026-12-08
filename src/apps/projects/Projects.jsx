@@ -5,7 +5,6 @@ import { launchById } from '../../os/launch.js'
 import { useWindowStore } from '../../windows/windowStore.js'
 
 const ROOT = 'My Projects'
-const GROUPS = ['Building', 'Concepts']
 
 // Your own folder art: save it as src/assets/icons/project-folder.svg. Until it exists, a drawn folder is used.
 const folderArt = Object.values(
@@ -81,6 +80,16 @@ function Page({ project }) {
           <li key={bullet}>{bullet}</li>
         ))}
       </ul>
+      {project.parts && (
+        <>
+          <h2>{project.partsTitle}</h2>
+          <ol className="px-bullets">
+            {project.parts.map((part) => (
+              <li key={part}>{part}</li>
+            ))}
+          </ol>
+        </>
+      )}
       {project.role && (
         <>
           <h2>My role</h2>
@@ -309,28 +318,21 @@ function Projects({ windowId }) {
           {currentProject ? (
             <Page project={currentProject} />
           ) : (
-            GROUPS.map((group) => (
-              <section key={group} className="px-group">
-                <h2>{group}</h2>
-                <ul className={view === 'list' ? 'px-files list' : 'px-files'}>
-                  {projects
-                    .filter((project) => project.group === group)
-                    .map((project) => (
-                      <li key={project.id}>
-                        <button
-                          type="button"
-                          className={selected === project.id ? 'px-file selected' : 'px-file'}
-                          onClick={() => activate(project.id)}
-                          onDoubleClick={() => go(project.id)}
-                        >
-                          <FolderIcon size={view === 'list' ? 16 : 48} />
-                          <span>{project.name}</span>
-                        </button>
-                      </li>
-                    ))}
-                </ul>
-              </section>
-            ))
+            <ul className={view === 'list' ? 'px-files list' : 'px-files all'}>
+              {projects.map((project) => (
+                <li key={project.id}>
+                  <button
+                    type="button"
+                    className={selected === project.id ? 'px-file selected' : 'px-file'}
+                    onClick={() => activate(project.id)}
+                    onDoubleClick={() => go(project.id)}
+                  >
+                    <FolderIcon size={view === 'list' ? 16 : 48} />
+                    <span>{project.name}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
           )}
         </div>
       </div>

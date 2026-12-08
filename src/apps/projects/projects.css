@@ -94,3 +94,6 @@
   .px-pane { display: none; }
   .px-file { width: 100%; }
 }
+.px-files.all { padding: 12px 14px; margin: 0; }
+.px-bullets { margin: 0; padding-left: 22px; }
+ol.px-bullets { list-style: decimal; }

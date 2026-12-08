@@ -1,0 +1,16 @@
+.px-status { display: flex; justify-content: space-between; padding: 2px 8px; border-top: 1px solid #aca899; }
+.px-go-arrow.big { width: 22px; height: 22px; font-size: 14px; border-radius: 50%; }
+.px-addr-text { padding: 2px 0; }
+.px-note.first { margin: 0; padding: 0; border: 0; }
+.pic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0; padding: 14px; list-style: none; }
+.pic-thumb {
+  display: flex; width: 100%; flex-direction: column; align-items: center; gap: 6px; padding: 8px;
+  border: 1px solid transparent; background: transparent; font: inherit;
+}
+.pic-thumb img { width: 130px; height: 100px; object-fit: cover; border: 1px solid #c5c1ae; box-shadow: 1px 1px 3px rgba(0,0,0,.25); }
+.pic-thumb span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 1px 3px; }
+.pic-thumb.selected { border-color: #316ac5; background: #e3ecfb; }
+.pic-view { display: flex; height: 100%; flex-direction: column; align-items: center; gap: 8px; margin: 0; padding: 14px; box-sizing: border-box; }
+.pic-view img { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; }
+.pic-view figcaption { font: 13px var(--font-xp); text-align: center; }
+.pic-empty { padding: 20px; color: #555; }

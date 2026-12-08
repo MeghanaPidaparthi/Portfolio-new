@@ -73,6 +73,14 @@ export const desktopIcons = [
     windowTitle: 'scratch.txt - Notepad',
     props: { file: 'scratch' },
   },
-  { id: 'gallery', label: 'Gallery', icon: 'gallery', appId: 'pictures' },
+  {
+    id: 'gallery',
+    label: 'Gallery',
+    icon: 'gallery',
+    appId: 'pictures',
+    windowTitle: 'My Pictures',
+    size: { w: 900, h: 560 },
+    center: true,
+  },
   { id: 'music', label: 'My Music', icon: 'music', appId: 'music' },
 ]
