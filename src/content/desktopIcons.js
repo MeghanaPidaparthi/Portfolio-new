@@ -16,7 +16,15 @@
  * @type {DesktopItem[]}
  */
 export const desktopIcons = [
-  { id: 'projects', label: 'Projects', icon: 'projects', appId: 'projects' },
+  {
+    id: 'projects',
+    label: 'Projects',
+    icon: 'projects',
+    appId: 'projects',
+    windowTitle: 'My Projects',
+    size: { w: 900, h: 560 },
+    center: true,
+  },
   { id: 'web-explorer', label: 'Internet Explorer', icon: 'explorer', appId: 'web-explorer' },
   {
     id: 'about-me',

@@ -10,6 +10,7 @@
 @import "./apps/browser/browser.css";
 @import "./apps/experience/experience.css";
 @import "./apps/resume/resume.css";
+@import "./apps/projects/projects.css";
 
 :root {
   font-family: var(--font-screen);
