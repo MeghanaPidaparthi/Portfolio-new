@@ -2,6 +2,15 @@ import { experience } from '../../content/experience.js'
 import { launchById } from '../../os/launch.js'
 import BrowserFrame from '../browser/BrowserFrame.jsx'
 
+const photoFiles = import.meta.glob('../../assets/experience/*.{jpg,jpeg,png,webp}', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+})
+const photoSources = Object.fromEntries(
+  Object.entries(photoFiles).map(([path, url]) => [path.split('/').pop().replace(/\.[^.]+$/, '').toLowerCase(), url]),
+)
+
 const pages = [
   { path: '', label: 'Home' },
   ...experience.roles.map((role) => ({ path: role.path, label: role.nav })),
@@ -23,6 +32,27 @@ function SiteLink({ to, tools, className, children }) {
     >
       {children}
     </a>
+  )
+}
+
+/** Photos from src/assets/experience/. Files that are not there yet are skipped, never broken. */
+function Photos({ photos }) {
+  const shown = (photos ?? []).filter((photo) => photoSources[photo.file.toLowerCase()])
+  if (shown.length === 0) return null
+  return (
+    <div className="site-photos">
+      {shown.map((photo) => {
+        const source = photoSources[photo.file.toLowerCase()]
+        return (
+          <figure key={photo.file}>
+            <a href={source} rel="noopener noreferrer" target="_blank">
+              <img alt={photo.alt} draggable="false" loading="lazy" src={source} />
+            </a>
+            <figcaption>{photo.caption}</figcaption>
+          </figure>
+        )
+      })}
+    </div>
   )
 }
 
@@ -84,6 +114,7 @@ function Role({ role }) {
               <li key={item}>{item}</li>
             ))}
           </ul>
+          <Photos photos={position.photos} />
         </Section>
       ))}
       {role.sections.map((section) => (
@@ -93,6 +124,7 @@ function Role({ role }) {
               <li key={item}>{item}</li>
             ))}
           </ul>
+          <Photos photos={section.photos} />
         </Section>
       ))}
     </>

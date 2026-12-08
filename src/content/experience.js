@@ -101,6 +101,10 @@ export const experience = {
             'Promoted events through social media and word of mouth.',
             'One of the reels I worked on reached about 20K views.',
           ],
+          photos: [
+            { file: 'mlsc-marketing-team', caption: 'With the MLSC team during my Marketing Lead term.', alt: 'The MLSC team in blazers standing in a row in front of a projector screen' },
+            { file: 'mlsc-marketing-azure-session', caption: 'Presenting at an MLSC session on Azure and AI tools.', alt: 'Speaking into a microphone at a podium with a slide on Azure and AI tools behind' },
+          ],
         },
         {
           title: 'Joint Secretary & Creative Build Studio (CBS) Wing Lead',
@@ -121,6 +125,12 @@ export const experience = {
           items: [
             'Co-led the event, which engaged over 200 students and involved more than 10 core members and volunteers.',
             'Hosted the event and moderated a panel on personal branding and technical growth, built around one idea: technical skills and personal branding matter equally for a career.',
+          ],
+          photos: [
+            { file: 'mlsc-inferex-team', caption: 'The INFEREX 2K26 team with faculty.', alt: 'The INFEREX 2K26 organising team and faculty posing on a stage in front of the event screen' },
+            { file: 'mlsc-inferex-panel-2', caption: 'Moderating the panel on personal branding and technical growth.', alt: 'Moderator speaking into a microphone between two panelists on stage' },
+            { file: 'mlsc-inferex-panel-1', caption: 'Listening in as the panel got going.', alt: 'Moderator facing two panelists seated at a table on stage' },
+            { file: 'mlsc-inferex-panel-3', caption: 'The panel in conversation.', alt: 'Three people seated at a table, one speaking into a microphone' },
           ],
         },
         {
