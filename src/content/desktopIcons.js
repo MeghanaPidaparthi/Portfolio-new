@@ -48,7 +48,15 @@ export const desktopIcons = [
     center: true,
   },
   { id: 'community', label: 'Community', icon: 'empty-folder', appId: 'community' },
-  { id: 'resume', label: 'Resume', icon: 'file', appId: 'resume' },
+  {
+    id: 'resume',
+    label: 'Resume',
+    icon: 'file',
+    appId: 'resume',
+    windowTitle: 'Resume.doc - WordPad',
+    size: { w: 780, h: 640 },
+    center: true,
+  },
   {
     id: 'notepad',
     label: 'Notepad',

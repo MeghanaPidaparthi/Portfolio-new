@@ -9,6 +9,7 @@
 @import "./apps/mail/mail.css";
 @import "./apps/browser/browser.css";
 @import "./apps/experience/experience.css";
+@import "./apps/resume/resume.css";
 
 :root {
   font-family: var(--font-screen);

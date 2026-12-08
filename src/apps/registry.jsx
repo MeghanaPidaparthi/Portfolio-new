@@ -1,11 +1,12 @@
 import Experience from './experience/Experience.jsx'
 import Mail from './mail/Mail.jsx'
 import Notepad from './notepad/Notepad.jsx'
+import Resume from './resume/Resume.jsx'
 import PlaceholderApp from './PlaceholderApp.jsx'
 import Welcome from './welcome/Welcome.jsx'
 
 /** Built apps, by appId. Each app is a component that receives { windowId, title, ...props }. */
-const apps = { experience: Experience, mail: Mail, notepad: Notepad, welcome: Welcome }
+const apps = { experience: Experience, mail: Mail, notepad: Notepad, resume: Resume, welcome: Welcome }
 
 /** Renders the app for an appId, falling back to the placeholder until it is built. */
 export function AppView({ appId, ...props }) {

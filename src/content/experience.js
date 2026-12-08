@@ -1,17 +1,11 @@
-/**
- * Experience pages, shown inside the browser window ("my-experience.com").
- * Anything in [PLACEHOLDER: ...] still needs your real detail (AGENTS rule 7).
- * Keep client names out of here unless the client has said yes.
- *
- * Each place has `positions` (dated roles, newest last) and optional `sections`.
- */
+
 export const experience = {
   domain: 'my-experience.com',
   siteName: 'Meghana',
   siteTag: 'experience',
   headline: 'Things I have done',
   intro:
-    'Design, prompts, content and a lot of coordination, across an agency and a college chapter. Pick a story below, or use the links on the left.',
+    'Design, prompts, content, workshops and a lot of coordination, across an agency, a college chapter and a student ambassador programme. Pick a story below, or use the links on the left.',
   footerNote: 'Not affiliated with Microsoft.',
 
   /** Left menu and "Top Stories" cards, in order. `path` is the part after the domain. */
@@ -22,7 +16,7 @@ export const experience = {
       tile: 'Oz',
       title: 'UI/UX Design Intern to Prompt Engineer & Team Lead',
       org: 'Ozibook, a social media and go-to-market agency',
-      dates: 'June 2025 to [PLACEHOLDER: end month]',
+      dates: 'June 2025 to September 2026',
       blurb:
         'Started designing client websites in Figma and Wix, then moved into prompt engineering, content and leading teams of up to 11.',
       intro:
@@ -37,7 +31,7 @@ export const experience = {
       positions: [
         {
           title: 'UI/UX Design Intern, then Sub-Team Lead',
-          dates: 'June 2025 to November 2025',
+          dates: 'June 2025 to December 2025',
           story:
             'I began on the web side, designing user interfaces, website layouts and prototypes for client projects in Figma and Wix. I worked on more than five client websites. Along the way I became Sub-Team Lead, coordinating design tasks and reviewing what the team delivered.',
           items: [
@@ -48,7 +42,7 @@ export const experience = {
         },
         {
           title: 'Prompt Engineer & Team Lead',
-          dates: 'December 2025 to [PLACEHOLDER: end month]',
+          dates: 'December 2025 to September 2026',
           story:
             'In December 2025 my role changed and widened. I worked across teams and functions depending on where support was needed, and a big part of the job became coordinating people.',
           items: [
@@ -139,12 +133,43 @@ export const experience = {
         },
       ],
     },
+    {
+      path: 'mlsa',
+      nav: 'MLSA',
+      tile: 'MS',
+      title: 'Microsoft Learn Student Ambassador (Associate)',
+      org: 'Microsoft Learn Student Ambassadors',
+      dates: 'May 2026 to present',
+      blurb: 'Teaching beginners: a hands-on Power BI workshop built around a Netflix content dashboard.',
+      intro:
+        'As an ambassador I teach what I am still learning, which is the fastest way to find out whether I really understand it.',
+      glance: [
+        ['Since', 'May 2026'],
+        ['Workshop', 'Power BI'],
+        ['Dataset', '8,800+ rows'],
+      ],
+      positions: [
+        {
+          title: 'Student Ambassador (Associate)',
+          dates: 'May 2026 to present',
+          story:
+            'I delivered a beginner-friendly Power BI workshop where attendees built a Netflix content dashboard from scratch.',
+          items: [
+            'Worked from a dataset of 8,800+ rows.',
+            'Walked through data cleaning, KPI cards, charts, slicers and filters.',
+            'Kept it beginner-friendly so people with no analytics background could follow along.',
+          ],
+        },
+      ],
+      sections: [],
+    },
   ],
 
   tools: [
     ['Design', 'Figma, Wix, website layouts and prototypes'],
     ['AI', 'ChatGPT, Gemini, Claude, Grok'],
     ['Writing and content', 'Captions, copy, social campaigns, reels'],
+    ['Data', 'Power BI dashboards, data cleaning, workshops'],
     ['Workspace', 'Notion playbooks, trackers, invoice templates'],
   ],
 
