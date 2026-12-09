@@ -18,7 +18,7 @@ export const startMenu = {
     { id: 'experience', label: 'Experience', icon: 'experience', open: 'experience' },
     { id: 'about-me', label: 'About-me.txt', icon: 'aboutme', open: 'about-me' },
     { id: 'github', label: 'GitHub', icon: 'github', link: 'github' },
-    { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin', link: 'linkedin' },
+    { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin', open: 'linkedin' },
   ],
   places: [
     {

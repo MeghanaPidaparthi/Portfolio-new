@@ -8,6 +8,8 @@
  * @property {object} [props]          Passed to the app, e.g. which text file Notepad shows.
  * @property {{ w: number, h: number }} [size]  Opening size, if not the default.
  * @property {string} [windowIcon]      Title-bar icon (file name in src/assets/icons/), if different from the desktop icon.
+ * @property {string} [windowKey]   Window key. Items that share one open the same window.
+ * @property {boolean} [hidden]       Not shown on the desktop, but can still be opened by id (Start menu, welcome tour).
  * @property {boolean} [center]        Open centred instead of cascading.
  */
 
@@ -25,7 +27,16 @@ export const desktopIcons = [
     size: { w: 900, h: 560 },
     center: true,
   },
-  { id: 'web-explorer', label: 'Internet Explorer', icon: 'explorer', appId: 'web-explorer' },
+  {
+    id: 'web-explorer',
+    label: 'Internet Explorer',
+    icon: 'explorer',
+    appId: 'web-explorer',
+    windowTitle: 'My socials - Internet Explorer',
+    windowIcon: 'explorer',
+    size: { w: 840, h: 600 },
+    center: true,
+  },
   {
     id: 'about-me',
     label: 'About-me.txt',
@@ -83,4 +94,17 @@ export const desktopIcons = [
     center: true,
   },
   { id: 'music', label: 'My Music', icon: 'music', appId: 'music' },
+  {
+    id: 'linkedin',
+    hidden: true, // not on the desktop. Opens the same browser window, straight on the LinkedIn page.
+    windowKey: 'web-explorer',
+    label: 'LinkedIn',
+    icon: 'explorer',
+    appId: 'web-explorer',
+    windowTitle: 'My socials - Internet Explorer',
+    windowIcon: 'explorer',
+    props: { initialPath: 'linkedin' },
+    size: { w: 840, h: 600 },
+    center: true,
+  },
 ]

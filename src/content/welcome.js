@@ -51,6 +51,12 @@ export const welcome = {
       heading: 'Gallery',
       text: 'pictures from events and sessions i have been part of. more will show up here over time.',
     },
+    {
+      open: 'web-explorer',
+      icon: 'explorer',
+      heading: 'Internet Explorer',
+      text: 'my LinkedIn and other places online, opened like a website from the old days. my LinkedIn page opens right inside this window.',
+    },
   ],
   labels: { next: 'Next >', back: '< Back', finish: 'Finish', cancel: 'Cancel', openApp: 'open it now' },
 }

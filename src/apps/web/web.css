@@ -1,0 +1,50 @@
+/* Internet Explorer start page and the early-style LinkedIn page. Uses em so Format > text size works. */
+.web-start { min-height: 100%; padding: 18px 22px; background: #fff; color: #000; font: 1em/1.5 Verdana, Tahoma, sans-serif; }
+.web-start h1 { margin: 0 0 6px; color: #003399; font: 700 1.5em Verdana, sans-serif; }
+.web-start ul { padding-left: 20px; }
+.web-start li { margin-bottom: 6px; }
+.web-start a { color: #0000cc; }
+.web-note { color: #666; font-size: .85em; }
+
+.lin { min-height: 100%; background: #fff; color: #000; font: 1em/1.45 Arial, Helvetica, sans-serif; }
+.lin a { color: #0000cc; }
+.lin-top {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; padding: 6px 14px;
+  border-bottom: 1px solid #9fb3cf; background: linear-gradient(#f3f6fa, #d9e3f0);
+}
+.lin-logo { color: #1b4f8a; font: 700 1.5em Arial, sans-serif; letter-spacing: -.5px; }
+.lin-top nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.lin-top button { padding: 0; border: 0; background: none; color: #0000cc; font: inherit; text-decoration: underline; cursor: pointer; }
+.lin-crumb { margin: 0; padding: 6px 14px; color: #555; font-size: .85em; }
+.lin-body { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 14px; padding: 6px 14px 14px; }
+.lin-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 10px; }
+.lin-photo {
+  display: grid; flex: none; place-items: center; width: 96px; height: 96px; overflow: hidden;
+  border: 1px solid #9fb3cf; background: #1b4f8a; color: #fff; font: 700 2em Arial, sans-serif;
+}
+.lin-photo img { width: 100%; height: 100%; object-fit: cover; }
+.lin-head h1 { margin: 0; color: #1b4f8a; font: 700 1.6em Arial, sans-serif; }
+.lin-headline { margin: 2px 0; font-weight: 700; }
+.lin-loc { margin: 0; color: #555; }
+.lin-facts { width: 100%; margin-bottom: 12px; border-collapse: collapse; }
+.lin-facts th { width: 110px; padding: 4px 8px 4px 0; text-align: left; vertical-align: top; color: #555; font-weight: 700; }
+.lin-facts td { padding: 4px 0; }
+.lin-facts ul { margin: 0; padding-left: 16px; }
+.lin-box { margin-bottom: 12px; border: 1px solid #c4d2e6; }
+.lin-box h2, .lin-side h2 { margin: 0; padding: 3px 8px; border-bottom: 1px solid #c4d2e6; background: #e6edf7; color: #1b4f8a; font: 700 1em Arial, sans-serif; }
+.lin-box > :not(h2) { margin-left: 10px; margin-right: 10px; }
+.lin-box > p:first-of-type, .lin-box > ul:first-of-type { margin-top: 8px; }
+.lin-box ul { padding-left: 18px; margin-bottom: 8px; }
+.lin-pre { white-space: pre-line; }
+.lin-org { margin-bottom: 8px; }
+.lin-org h3 { margin: 10px 10px 2px; font: 700 1em Arial, sans-serif; }
+.lin-role { margin: 4px 10px 8px; }
+.lin-role h4 { margin: 0; font: 700 1em Arial, sans-serif; }
+.lin-role p { margin: 0 0 2px; }
+.lin-role ul { margin: 4px 0 0; padding-left: 18px; }
+.lin-dates { color: #555; font-size: .9em; }
+.lin-side { border: 1px solid #c4d2e6; }
+.lin-side p { margin: 8px 10px; }
+.lin-action { padding: 3px 12px; border: 1px solid #1c5180; border-radius: 3px; background: linear-gradient(#fff, #ece9d8); font: inherit; cursor: pointer; }
+.lin-foot { margin: 0; padding: 8px 14px 14px; border-top: 1px solid #c4d2e6; color: #666; font-size: .8em; text-align: center; }
+@media (max-width: 640px) { .lin-body { grid-template-columns: 1fr; } }

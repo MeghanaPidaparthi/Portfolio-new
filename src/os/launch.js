@@ -8,7 +8,7 @@ import { useWindowStore } from '../windows/windowStore.js'
  */
 export function launchItem(item) {
   useWindowStore.getState().open({
-    key: item.id,
+    key: item.windowKey ?? item.id,
     appId: item.appId,
     title: item.windowTitle ?? item.label,
     icon: item.windowIcon && getIconSource(item.windowIcon) ? item.windowIcon : item.icon,

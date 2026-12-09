@@ -20,14 +20,14 @@ function toPath(typed, domain) {
  * Community can all live in the same frame.
  * @param {{ windowId: string, domain: string, pages: { path: string, label: string }[],
  *   render: (path: string, tools: { go: (path: string) => void, hover: (text: string) => void }) => import('react').ReactNode,
- *   onEmail?: () => void }} props
+ *   onEmail?: () => void, initialPath?: string }} props
  */
-function BrowserFrame({ windowId, domain, pages, render, onEmail }) {
+function BrowserFrame({ windowId, domain, pages, render, onEmail, initialPath = '' }) {
   const close = useWindowStore((state) => state.close)
   const toggleMaximise = useWindowStore((state) => state.toggleMaximise)
   const maximised = useWindowStore((state) => state.windows.find((win) => win.id === windowId)?.maximised)
-  const [path, setPath] = useState('')
-  const [typed, setTyped] = useState(domain)
+  const [path, setPath] = useState(initialPath)
+  const [typed, setTyped] = useState(initialPath ? `${domain}/${initialPath}` : domain)
   const [size, setSize] = useState('Medium')
   const [openMenu, setOpenMenu] = useState(null)
   const [status, setStatus] = useState('Done')

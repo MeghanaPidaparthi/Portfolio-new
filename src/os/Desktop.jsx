@@ -91,7 +91,7 @@ function Desktop() {
       style={wallpaperSrc ? { backgroundImage: `url(${wallpaperSrc})` } : undefined}
     >
       <ul className="desktop-icons" aria-label="Desktop shortcuts">
-        {desktopIcons.map((item) => (
+        {desktopIcons.filter((item) => !item.hidden).map((item) => (
           <li key={item.id}>
             <DesktopIcon
               item={item}
