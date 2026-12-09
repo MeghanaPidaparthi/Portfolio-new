@@ -3,6 +3,7 @@ import { projects } from '../../content/projects.js'
 import { links } from '../../content/links.js'
 import { launchById } from '../../os/launch.js'
 import { useWindowStore } from '../../windows/windowStore.js'
+import Arrow from '../shared/XpArrow.jsx'
 
 const ROOT = 'My Projects'
 
@@ -18,16 +19,6 @@ function FolderIcon({ size = 48 }) {
       <path d="M4 12h14l4 4h22v26H4z" fill="#e8c46a" stroke="#b8902f" strokeWidth="1.2" />
       <path d="M4 20h40l-3 22H4z" fill="#f8e08e" stroke="#b8902f" strokeWidth="1.2" />
       <rect x="14" y="8" width="18" height="16" fill="#fff" stroke="#9aa7bf" transform="rotate(-6 23 16)" />
-    </svg>
-  )
-}
-
-function Arrow({ dir }) {
-  const rotate = { back: 180, forward: 0, up: -90 }[dir]
-  return (
-    <svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style={{ transform: `rotate(${rotate}deg)` }}>
-      <circle cx="11" cy="11" r="9.5" fill="#3ea53e" stroke="#1f6d1f" />
-      <path d="M5 11h9M11 6l5 5-5 5" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }

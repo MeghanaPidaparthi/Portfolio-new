@@ -105,6 +105,30 @@
   margin-left: 12px;
 }
 
+.welcome-footer .xp-btn:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+.welcome-step {
+  margin-right: auto;
+  color: #555555;
+  font-size: 11px;
+}
+
+.welcome-tour-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.welcome-open {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  font-size: 11px;
+}
+
 .xp-btn {
   min-width: 73px;
   height: 21px;

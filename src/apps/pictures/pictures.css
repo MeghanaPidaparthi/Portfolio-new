@@ -1,5 +1,4 @@
 .px-status { display: flex; justify-content: space-between; padding: 2px 8px; border-top: 1px solid #aca899; }
-.px-go-arrow.big { width: 22px; height: 22px; font-size: 14px; border-radius: 50%; }
 .px-addr-text { padding: 2px 0; }
 .px-note.first { margin: 0; padding: 0; border: 0; }
 .pic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0; padding: 14px; list-style: none; }

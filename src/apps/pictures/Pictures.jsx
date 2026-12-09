@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { gallery } from '../../content/gallery.js'
 import { launchById } from '../../os/launch.js'
 import { useWindowStore } from '../../windows/windowStore.js'
+import Arrow from '../shared/XpArrow.jsx'
 
 const files = {
   ...import.meta.glob('../../assets/experience/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default', query: '?url' }),
@@ -90,15 +91,15 @@ function Pictures({ windowId }) {
       </div>
 
       <div className="px-toolbar">
-        <button type="button" onClick={() => setShown(null)} disabled={shown === null} title="Back to all pictures">
-          <span className="px-go-arrow big">←</span>
+        <button type="button" onClick={() => step(-1)} disabled={shown === null} title="Previous picture">
+          <Arrow dir="back" />
           <span>Back</span>
         </button>
-        <button type="button" onClick={() => step(-1)} disabled={shown === null} title="Previous picture">
-          <span>Previous</span>
-        </button>
         <button type="button" onClick={() => step(1)} disabled={shown === null} title="Next picture">
-          <span>Next</span>
+          <Arrow dir="forward" />
+        </button>
+        <button type="button" onClick={() => setShown(null)} disabled={shown === null} title="Up to all pictures">
+          <Arrow dir="up" />
         </button>
       </div>
 
