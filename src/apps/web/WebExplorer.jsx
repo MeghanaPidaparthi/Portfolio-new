@@ -1,4 +1,6 @@
 import { linkedin } from '../../content/linkedin.js'
+import { projects } from '../../content/projects.js'
+import { github } from '../../content/github.js'
 import { web } from '../../content/web.js'
 import { resume } from '../../content/resume.js'
 import { links } from '../../content/links.js'
@@ -18,6 +20,7 @@ const image = (name) => (name ? images[name.toLowerCase()] : undefined)
 const pages = [
   { path: '', label: 'My places online' },
   { path: 'linkedin', label: 'LinkedIn' },
+  { path: 'github', label: 'GitHub' },
 ]
 
 const visibleSites = web.sites.filter((site) => site.path || links[site.link]?.url)
@@ -239,10 +242,141 @@ function Profile({ tools }) {
   )
 }
 
+/** The GitHub page, in the plain style of its early years, laid out like a profile with a README. */
+function GitHubPage({ tools }) {
+  const url = links.github?.url
+  const username = url ? url.replace(/\/$/, '').split('/').pop() : ''
+  const avatar = image('avatar')
+  const initials = linkedin.name.split(' ').map((part) => part[0]).slice(0, 2).join('')
+  const { readme } = github
+
+  return (
+    <div className="gh">
+      <header className="gh-top">
+        <span className="gh-logo">GitHub</span>
+        <span className="gh-path">
+          <SiteLink to="" tools={tools}>My places online</SiteLink> / {username}
+        </span>
+      </header>
+      <div className="gh-body">
+        <aside className="gh-profile">
+          <div className="gh-photo">
+            {avatar ? <img src={avatar} alt={linkedin.name} draggable="false" /> : <span aria-hidden="true">{initials}</span>}
+          </div>
+          <h1>{linkedin.name}</h1>
+          <p className="gh-user">
+            {username} &middot; {github.pronouns}
+          </p>
+          <p>
+            <button type="button" className="gh-action" onClick={() => launchById('mail')}>
+              Contact me
+            </button>
+          </p>
+          <ul className="gh-facts">
+            {github.location && <li>{github.location}</li>}
+            {github.website && (
+              <li>
+                <a href={github.website} target="_blank" rel="noopener noreferrer">{github.website.replace(/^https?:\/\//, '')}</a>
+              </li>
+            )}
+            {links.linkedin?.url && (
+              <li>
+                <a href={links.linkedin.url} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </li>
+            )}
+            {url && (
+              <li>
+                <a href={url} target="_blank" rel="noopener noreferrer">My real GitHub profile</a>
+              </li>
+            )}
+          </ul>
+        </aside>
+        <main>
+          <section className="gh-readme">
+            <h2 className="gh-file">
+              {username} / <b>README.md</b>
+            </h2>
+            <div className="gh-readme-body">
+              <h3>{readme.heading}</h3>
+              <ul>
+                {readme.intro.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+              <h4>Tech Stack</h4>
+              <ul>
+                {readme.stack.map(([label, value]) => (
+                  <li key={label}>
+                    <b>{label}:</b> {value}
+                  </li>
+                ))}
+              </ul>
+              <h4>What I&apos;m Up To</h4>
+              <ul>
+                {readme.upTo.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+              <h4>Featured Projects</h4>
+              <ul>
+                {readme.featured.map((item) => (
+                  <li key={item.name}>
+                    {item.url ? (
+                      <a href={item.url} target="_blank" rel="noopener noreferrer">{item.name}</a>
+                    ) : (
+                      <b>{item.name}</b>
+                    )}{' '}
+                    - {item.blurb}
+                  </li>
+                ))}
+              </ul>
+              <p><i>{readme.featuredNote}</i></p>
+              <h4>{readme.connectHeading}</h4>
+              <ul>
+                <li>
+                  <button type="button" className="gh-linkbtn" onClick={() => launchById('mail')}>Send me a message</button>
+                </li>
+                {links.linkedin?.url && (
+                  <li>
+                    <a href={links.linkedin.url} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  </li>
+                )}
+              </ul>
+            </div>
+          </section>
+
+          <h2 className="gh-heading">Repositories ({projects.length})</h2>
+          <ul className="gh-repos">
+            {projects.map((project) => (
+              <li key={project.id}>
+                <h3>
+                  {project.repo ? (
+                    <a href={project.repo} target="_blank" rel="noopener noreferrer">{project.name}</a>
+                  ) : (
+                    <span>{project.name}</span>
+                  )}
+                  {project.status && <span className="gh-tag">{project.status}</span>}
+                </h3>
+                <p>{project.blurb}</p>
+                <p className="gh-meta">
+                  {project.stack.length > 0 && <span>{project.stack.join(', ')}</span>}
+                  {!project.repo && <span>Code link coming soon</span>}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </main>
+      </div>
+      <p className="lin-foot">{web.footerNote}</p>
+    </div>
+  )
+}
+
 /** "my-socials.com": Internet Explorer, with a start page and the LinkedIn page. */
 function WebExplorer({ windowId, initialPath = '' }) {
   function render(path, tools) {
     if (path === 'linkedin') return <Profile tools={tools} />
+    if (path === 'github') return <GitHubPage tools={tools} />
     if (path === '') return <Start tools={tools} />
     return (
       <div className="web-start">

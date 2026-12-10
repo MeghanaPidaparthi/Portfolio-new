@@ -107,4 +107,17 @@ export const desktopIcons = [
     size: { w: 840, h: 600 },
     center: true,
   },
+  {
+    id: 'github',
+    hidden: true, // not on the desktop. Opens the same browser window, straight on the GitHub page.
+    windowKey: 'web-explorer',
+    label: 'GitHub',
+    icon: 'explorer',
+    appId: 'web-explorer',
+    windowTitle: 'My socials - Internet Explorer',
+    windowIcon: 'explorer',
+    props: { initialPath: 'github' },
+    size: { w: 840, h: 600 },
+    center: true,
+  },
 ]

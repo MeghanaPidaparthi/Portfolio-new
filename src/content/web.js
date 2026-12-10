@@ -10,7 +10,7 @@ export const web = {
   // Entries whose link has no url yet in links.js are hidden.
   sites: [
     { label: 'LinkedIn', blurb: 'My profile: roles, education, skills and languages.', path: 'linkedin' },
-    { label: 'GitHub', blurb: 'My code. Opens in a new tab.', link: 'github' },
+    { label: 'GitHub', blurb: 'My projects as repositories, with links to the code as it goes public.', path: 'github' },
   ],
   footerNote: 'Not affiliated with LinkedIn or GitHub.',
 }

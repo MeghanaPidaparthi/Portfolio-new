@@ -48,3 +48,36 @@
 .lin-action { padding: 3px 12px; border: 1px solid #1c5180; border-radius: 3px; background: linear-gradient(#fff, #ece9d8); font: inherit; cursor: pointer; }
 .lin-foot { margin: 0; padding: 8px 14px 14px; border-top: 1px solid #c4d2e6; color: #666; font-size: .8em; text-align: center; }
 @media (max-width: 640px) { .lin-body { grid-template-columns: 1fr; } }
+
+/* GitHub page, early plain style */
+.gh { min-height: 100%; background: #fff; color: #333; font: 1em/1.45 Helvetica, Arial, sans-serif; }
+.gh a { color: #4183c4; }
+.gh-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; padding: 8px 16px; background: linear-gradient(#3a3a3a, #1c1c1c); color: #fff; }
+.gh-logo { font: 700 1.4em Helvetica, Arial, sans-serif; }
+.gh-path { color: #ccc; font-size: .9em; }
+.gh-path a { color: #9cc3f0; }
+.gh-body { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; padding: 16px; }
+.gh-photo { display: grid; place-items: center; width: 160px; height: 160px; overflow: hidden; border: 1px solid #ddd; background: #1c1c1c; color: #fff; font: 700 2.4em Helvetica, sans-serif; }
+.gh-photo img { width: 100%; height: 100%; object-fit: cover; }
+.gh-profile h1 { margin: 10px 0 0; font: 700 1.4em Helvetica, Arial, sans-serif; }
+.gh-user { margin: 0 0 8px; color: #777; }
+.gh-action { padding: 3px 12px; border: 1px solid #ccc; border-radius: 3px; background: linear-gradient(#fafafa, #e6e6e6); font: inherit; cursor: pointer; }
+.gh-body h2 { margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid #ddd; font: 700 1.1em Helvetica, Arial, sans-serif; }
+.gh-repos { margin: 0; padding: 0; list-style: none; }
+.gh-repos li { padding: 10px 0; border-bottom: 1px solid #eee; }
+.gh-repos h3 { margin: 0; font: 700 1.05em Helvetica, Arial, sans-serif; }
+.gh-repos p { margin: 2px 0; }
+.gh-tag { margin-left: 8px; padding: 0 6px; border: 1px solid #e0c36a; background: #fff8dc; color: #6b5300; font: 400 .75em Helvetica, sans-serif; }
+.gh-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: #777; font-size: .85em; }
+@media (max-width: 640px) { .gh-body { grid-template-columns: 1fr; } }
+.gh-facts { margin: 0; padding: 0; list-style: none; }
+.gh-facts li { margin-bottom: 4px; overflow-wrap: anywhere; }
+.gh-readme { margin-bottom: 18px; border: 1px solid #d8d8d8; border-radius: 3px; }
+.gh-file { margin: 0; padding: 6px 12px; border: 0; border-bottom: 1px solid #d8d8d8; background: #f3f3f3; font: 400 .9em 'Courier New', monospace; }
+.gh-readme-body { padding: 4px 16px 12px; }
+.gh-readme-body h3 { margin: 12px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #ddd; font: 700 1.4em Helvetica, Arial, sans-serif; }
+.gh-readme-body h4 { margin: 16px 0 6px; padding-bottom: 3px; border-bottom: 1px solid #ddd; font: 700 1.1em Helvetica, Arial, sans-serif; }
+.gh-readme-body ul { margin: 0; padding-left: 22px; list-style: disc; }
+.gh-readme-body li { margin-bottom: 3px; }
+.gh-linkbtn { padding: 0; border: 0; background: none; color: #4183c4; font: inherit; text-decoration: underline; cursor: pointer; }
+.gh-heading { margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid #ddd; font: 700 1.1em Helvetica, Arial, sans-serif; }
