@@ -36,8 +36,8 @@ export const welcome = {
     {
       open: 'about-me',
       icon: 'aboutme',
-      heading: 'About-me.txt',
-      text: 'the longer version of me, in a text file. a good place to start if you want to know who is behind all this.',
+      heading: 'About-me.exe',
+      text: 'the longer version of me, in tabs: food, music, teaching and the things i am weirdly into. a good place to start if you want to know who is behind all this.',
     },
     {
       open: 'mail',

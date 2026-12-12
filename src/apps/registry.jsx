@@ -1,5 +1,6 @@
 import Experience from './experience/Experience.jsx'
 import WebExplorer from './web/WebExplorer.jsx'
+import About from './about/About.jsx'
 import Mail from './mail/Mail.jsx'
 import Notepad from './notepad/Notepad.jsx'
 import Pictures from './pictures/Pictures.jsx'
@@ -9,7 +10,7 @@ import PlaceholderApp from './PlaceholderApp.jsx'
 import Welcome from './welcome/Welcome.jsx'
 
 /** Built apps, by appId. Each app is a component that receives { windowId, title, ...props }. */
-const apps = { experience: Experience, mail: Mail, notepad: Notepad, pictures: Pictures, projects: Projects, resume: Resume, 'web-explorer': WebExplorer, welcome: Welcome }
+const apps = { about: About, experience: Experience, mail: Mail, notepad: Notepad, pictures: Pictures, projects: Projects, resume: Resume, 'web-explorer': WebExplorer, welcome: Welcome }
 
 /** Renders the app for an appId, falling back to the placeholder until it is built. */
 export function AppView({ appId, ...props }) {

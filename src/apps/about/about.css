@@ -1,0 +1,31 @@
+.ab { display: flex; flex-direction: column; height: 100%; padding: 8px 10px 10px; background: #ece9d8; font: 12px/1.45 var(--font-xp); color: #000; box-sizing: border-box; }
+.ab-frame { display: flex; flex: 1; min-height: 0; flex-direction: column; }
+.ab-tabs { display: flex; gap: 2px; padding-left: 2px; overflow-x: auto; }
+.ab-tab {
+  position: relative; top: 1px; padding: 4px 12px; border: 1px solid #919b9c; border-bottom: 0;
+  border-radius: 3px 3px 0 0; background: linear-gradient(#fff, #ecebe5); font: inherit; white-space: nowrap;
+}
+.ab-tab:hover { box-shadow: inset 0 2px 0 #f9b64d; }
+.ab-tab.is-active { z-index: 1; padding-top: 6px; margin-top: -2px; background: #fcfcfe; box-shadow: inset 0 2px 0 #f9b64d; }
+.ab-panel { display: flex; flex: 1; min-height: 0; flex-direction: column; padding: 14px 16px; overflow: auto; border: 1px solid #919b9c; background: linear-gradient(#fcfcfe, #f4f3ee); }
+.ab-title { margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid #c5c1ae; color: #215dc6; font: italic 700 13px var(--font-xp); }
+.ab-content { display: flex; flex: 1; gap: 18px; align-items: flex-start; }
+.ab-text { flex: 1; min-width: 0; }
+.ab-text h1 { margin: 0 0 8px; font: 700 16px var(--font-xp); }
+.ab-text p { margin: 0 0 9px; }
+.ab-text ul { margin: 0; padding-left: 18px; list-style: disc; }
+.ab-text li { margin-bottom: 5px; }
+.ab-photos { display: flex; flex: none; width: 190px; flex-direction: column; gap: 14px; }
+.ab-photo { margin: 0; padding: 8px 8px 22px; border: 1px solid #d4d0c0; background: #fff; box-shadow: 1px 2px 5px rgba(0,0,0,.3); transform: rotate(var(--tilt, 0deg)); }
+.ab-photo img { display: block; width: 100%; max-height: 240px; object-fit: cover; }
+.ab-empty { display: flex; flex-direction: column; align-items: center; gap: 6px; transform: none; padding: 26px 10px; border: 2px dashed #b5b09a; background: #faf9f4; box-shadow: none; color: #6f6c5e; font-size: 11px; text-align: center; overflow-wrap: anywhere; }
+.ab-empty small { color: #9a9784; }
+.ab-empty-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #d6dff7; color: #215dc6; font: 700 20px var(--font-xp); }
+.ab-spotify { width: 100%; border: 0; border-radius: 12px; }
+.ab-foot { margin: 10px 0 0; color: #666; font-size: 11px; text-align: right; }
+.ab-buttons { display: flex; justify-content: flex-end; gap: 6px; padding-top: 10px; }
+@media (max-width: 560px) {
+  .ab-content { flex-direction: column; }
+  .ab-photos { width: 100%; flex-direction: row; flex-wrap: wrap; }
+  .ab-photo { width: 140px; }
+}

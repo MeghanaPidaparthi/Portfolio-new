@@ -16,7 +16,7 @@ export const startMenu = {
     { id: 'resume', label: 'Resume', icon: 'file', open: 'resume' },
     { id: 'projects', label: 'Projects', icon: 'projects', open: 'projects' },
     { id: 'experience', label: 'Experience', icon: 'experience', open: 'experience' },
-    { id: 'about-me', label: 'About-me.txt', icon: 'aboutme', open: 'about-me' },
+    { id: 'about-me', label: 'About-me.exe', icon: 'aboutme', open: 'about-me' },
     { id: 'github', label: 'GitHub', icon: 'github', open: 'github' },
     { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin', open: 'linkedin' },
   ],

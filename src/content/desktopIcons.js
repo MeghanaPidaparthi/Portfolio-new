@@ -39,12 +39,13 @@ export const desktopIcons = [
   },
   {
     id: 'about-me',
-    label: 'About-me.txt',
+    label: 'About-me.exe',
     icon: 'aboutme',
-    appId: 'notepad',
-    windowTitle: 'About-me.txt - Notepad',
-    props: { file: 'about-me' },
-    size: { w: 620, h: 460 },
+    appId: 'about',
+    windowTitle: 'About Meghana',
+    windowIcon: 'aboutme',
+    size: { w: 700, h: 500 },
+    center: true,
   },
   {
     id: 'mail',

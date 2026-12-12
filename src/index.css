@@ -13,6 +13,7 @@
 @import "./apps/projects/projects.css";
 @import "./apps/pictures/pictures.css";
 @import "./apps/web/web.css";
+@import "./apps/about/about.css";
 
 :root {
   font-family: var(--font-screen);
