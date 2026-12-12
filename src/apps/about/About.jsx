@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { about } from '../../content/about.js'
 import { launchById } from '../../os/launch.js'
+import { spotifyEmbed } from '../../os/spotify.js'
 import { useWindowStore } from '../../windows/windowStore.js'
 
 const imageFiles = import.meta.glob('../../assets/aboutme/*.{jpg,jpeg,png,webp}', {
@@ -17,12 +18,6 @@ const photosFor = (id) =>
   images
     .filter((image) => image.name === id || new RegExp(`^${id}-\\d+$`).test(image.name))
     .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }))
-
-/** Turns a Spotify playlist, album or track link into its embed address. Anything else gives null. */
-function spotifyEmbed(url) {
-  const match = /^https:\/\/open\.spotify\.com\/(playlist|album|track)\/([A-Za-z0-9]+)/.exec((url ?? '').trim())
-  return match ? `https://open.spotify.com/embed/${match[1]}/${match[2]}` : null
-}
 
 function Photos({ tab }) {
   const photos = photosFor(tab.id)

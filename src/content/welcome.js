@@ -40,6 +40,18 @@ export const welcome = {
       text: 'the longer version of me, in tabs: food, music, teaching and the things i am weirdly into. a good place to start if you want to know who is behind all this.',
     },
     {
+      open: 'community',
+      icon: 'explorer',
+      heading: 'Community',
+      text: 'events i helped run, including Agentathon 2025 and my MLSC club work, as a little website.',
+    },
+    {
+      open: 'music',
+      icon: 'music',
+      heading: 'My Music',
+      text: 'a playlist of what i am listening to, in a media player. press play.',
+    },
+    {
       open: 'mail',
       icon: 'email',
       heading: 'Emails',

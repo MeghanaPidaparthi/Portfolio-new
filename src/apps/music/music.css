@@ -1,0 +1,10 @@
+.wmp { display: flex; height: 100%; flex-direction: column; background: linear-gradient(#2a3a5c, #131c33); color: #dfe8ff; font: 12px var(--font-xp); }
+.wmp-top { display: flex; align-items: center; gap: 16px; padding: 8px 14px; border-bottom: 1px solid #4a5d8a; background: linear-gradient(#4f6aa8, #2a3a5c); }
+.wmp-logo { font: italic 700 15px var(--font-xp); color: #fff; text-shadow: 0 1px 2px #000; }
+.wmp-now { display: flex; flex-direction: column; }
+.wmp-now small { color: #b9c8ee; }
+.wmp-stage { display: grid; flex: 1; min-height: 0; place-items: center; padding: 14px; overflow: auto; }
+.wmp-embed { width: 100%; max-width: 560px; border: 0; border-radius: 12px; }
+.wmp-empty { color: #9fb0d8; }
+.wmp-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 8px 14px; border-top: 1px solid #4a5d8a; color: #9fb0d8; font-size: 11px; }
+.wmp-foot a { color: #9cc3f0; }

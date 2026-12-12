@@ -67,7 +67,16 @@ export const desktopIcons = [
     size: { w: 840, h: 600 },
     center: true,
   },
-  { id: 'community', label: 'Community', icon: 'empty-folder', appId: 'community' },
+  {
+    id: 'community',
+    label: 'Community',
+    icon: 'empty-folder',
+    appId: 'community',
+    windowTitle: 'Community - Internet Explorer',
+    windowIcon: 'explorer',
+    size: { w: 840, h: 600 },
+    center: true,
+  },
   {
     id: 'resume',
     label: 'Resume',
@@ -94,7 +103,15 @@ export const desktopIcons = [
     size: { w: 900, h: 560 },
     center: true,
   },
-  { id: 'music', label: 'My Music', icon: 'music', appId: 'music' },
+  {
+    id: 'music',
+    label: 'My Music',
+    icon: 'music',
+    appId: 'music',
+    windowTitle: 'Windows Media Player',
+    size: { w: 640, h: 540 },
+    center: true,
+  },
   {
     id: 'linkedin',
     hidden: true, // not on the desktop. Opens the same browser window, straight on the LinkedIn page.

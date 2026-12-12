@@ -14,7 +14,7 @@ export const about = {
   placeholders: true,
   // Music tab: paste a Spotify playlist link (open.spotify.com/playlist/...) to show a small player
   // instead of a photo. Leave '' for none. Only Spotify playlist, album and track links work.
-  spotify: '',
+  spotify: 'https://open.spotify.com/playlist/49gGZ04ImuxYExgKTO3REb',
   windowTitle: 'About Meghana',
   title: 'A little bit of everything, and a whole lot of figuring things out.',
   tabs: [
@@ -25,40 +25,42 @@ export const about = {
       heading: "Hi, I'm Meghana!",
       text: `A 20-something engineering student who is still figuring out what to do with all the tabs open in her head.
 
-My mind wanders everywhere, honestly. I could be thinking about something completely random, overanalysing a conversation from three days ago, or suddenly deciding that I need to learn something new. Sometimes I have way too many thoughts. Other times, not a single functioning brain cell. It's a balance, I suppose.
+My mind wanders everywhere, all the time. Tell me to lock in and I will lock in completely. Otherwise I'm usually funny and chilling around.
 
-I'm very much an introvert who enjoys talking when the vibe is right. I overthink things that don't need thinking and somehow forget to think when it actually matters.`,
+People see my face and assume I'm effortlessly good at everything. I'm not. I struggle a lot, I just don't announce it.`,
     },
     {
       id: 'food',
       label: 'Food',
       soon: 'food photos coming soon',
       heading: 'Feeding people',
-      text: `I'm quite fond of cooking. In fact, feeding people might just be my favourite way of showing affection.
+      text: `Cooking is my love language. Yes, I can actually cook.
 
-I love experimenting with different cuisines, whether it's Indian, Italian, Mexican, Korean or whatever catches my attention next. Punjabi food has a special place in my heart, although I won't claim to cook it anywhere close to how Punjabis do.
+When nobody's watching, it's usually pasta, ramyeon, momos, besan ka cheela, bibimbap, schezwan fried rice or paneer masala.
 
-I'm usually happiest when there's something cooking in the kitchen and someone around to share it with.`,
+If I'm cooking, it means I like you.`,
     },
     {
       id: 'music',
       label: 'Music',
       soon: 'a playlist is coming soon',
       heading: 'Currently blasting my ears',
-      text: `Finding a good song and blasting my ears with it? Instant happiness.
+      text: `On repeat right now: redred by Cortis, Party 4 U by Charli XCX and Sadi Galli Aaja by Ayushmann Khurrana.
 
-Singing in the bathroom, like nobody can hear me (hopefully)? A regular occurrence.
+Finding a good song and blasting my ears with it? Instant happiness. Singing in the bathroom, like nobody can hear me (hopefully)? A regular occurrence.
 
-Watching my favourite series with a bowl of nachos? An ideal evening.`,
+On screen it's web series: thrillers, suspense and action first, a romantic one once in a while.`,
     },
     {
       id: 'teaching',
       label: 'Teaching',
       soon: 'picture coming soon',
       heading: 'The classroom dream',
-      text: `There's a part of me that has always wanted to teach. I genuinely enjoy mathematics and social studies, and I love the idea of helping younger students understand the world around them, build strong foundations and grow into thoughtful people.
+      text: `I take tuitions at home for primary and secondary school kids. Mostly numbers, basic maths, languages and the foundations, so they can read and write better.
 
-Maybe someday I'll get to spend my afternoons teaching high school concepts and making a difference in a classroom.`,
+I used to make them recite multiplication tables from 1 to 20, then states and capitals, then India map practice. The kids are very comfortable with me, so they say a lot of things.
+
+Someday I'd like to do this in a proper classroom.`,
     },
     {
       id: 'someday',
@@ -78,9 +80,10 @@ For now, I'm just taking things as they come, trying new things, making mistakes
       heading: "Things I'm weirdly into",
       list: [
         'Learning Korean. I passed TOPIK I on my first attempt.',
+        'Learning sign language.',
         'K-pop.',
+        'Painting, when I have the time and the patience.',
         'Law. I have a keen eye for it.',
-        'Painting.',
         'Silly game ideas. I once designed a pixel-style chai-making ASMR game.',
         'UI/UX. I will critique your interface. Gently. Maybe.',
         'A very close group of school friends, who I hold dear.',

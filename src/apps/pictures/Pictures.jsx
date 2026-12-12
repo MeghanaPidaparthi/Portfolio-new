@@ -6,6 +6,7 @@ import Arrow from '../shared/XpArrow.jsx'
 
 const files = {
   ...import.meta.glob('../../assets/experience/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default', query: '?url' }),
+  ...import.meta.glob('../../assets/community/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default', query: '?url' }),
   ...import.meta.glob('../../assets/gallery/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default', query: '?url' }),
 }
 const sources = Object.fromEntries(
@@ -27,6 +28,8 @@ function Panel({ title, children }) {
     </section>
   )
 }
+
+const albums = [...new Set(pictures.map((picture) => picture.album ?? 'Pictures'))]
 
 /** My Pictures: thumbnails, and a larger view of one picture with previous and next. */
 function Pictures({ windowId }) {
@@ -146,26 +149,41 @@ function Pictures({ windowId }) {
           {viewing ? (
             <figure className="pic-view">
               <img src={viewing.src} alt={viewing.alt} draggable="false" />
-              <figcaption>{viewing.caption}</figcaption>
+              <figcaption>
+                {viewing.caption}
+                {viewing.verify && (
+                  <>
+                    {' '}
+                    <a href={viewing.verify} target="_blank" rel="noopener noreferrer">Check this certificate</a>
+                  </>
+                )}
+              </figcaption>
             </figure>
           ) : pictures.length === 0 ? (
             <p className="pic-empty">No pictures yet.</p>
           ) : (
-            <ul className="pic-grid">
-              {pictures.map((picture, index) => (
-                <li key={picture.file}>
-                  <button
-                    type="button"
-                    className={selected === index ? 'pic-thumb selected' : 'pic-thumb'}
-                    onClick={() => (selected === index ? setShown(index) : setSelected(index))}
-                    onDoubleClick={() => setShown(index)}
-                  >
-                    <img src={picture.src} alt={picture.alt} draggable="false" loading="lazy" />
-                    <span>{picture.file}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
+            albums.map((album) => (
+              <section key={album} className="pic-album">
+                <h2>{album}</h2>
+                <ul className="pic-grid">
+                  {pictures.map((picture, index) =>
+                    (picture.album ?? 'Pictures') !== album ? null : (
+                      <li key={picture.file}>
+                        <button
+                          type="button"
+                          className={selected === index ? 'pic-thumb selected' : 'pic-thumb'}
+                          onClick={() => (selected === index ? setShown(index) : setSelected(index))}
+                          onDoubleClick={() => setShown(index)}
+                        >
+                          <img src={picture.src} alt={picture.alt} draggable="false" loading="lazy" />
+                          <span>{picture.label ?? picture.file}</span>
+                        </button>
+                      </li>
+                    ),
+                  )}
+                </ul>
+              </section>
+            ))
           )}
         </div>
       </div>

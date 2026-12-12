@@ -21,22 +21,8 @@ export const startMenu = {
     { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin', open: 'linkedin' },
   ],
   places: [
-    {
-      id: 'my-documents',
-      label: 'My Documents',
-      icon: 'my-documents',
-      app: { key: 'my-documents', appId: 'explorer', title: 'My Documents', props: { path: '/My Documents' } },
-    },
     { id: 'my-pictures', label: 'My Pictures', icon: 'my-pictures', open: 'gallery' },
     { id: 'my-music', label: 'My Music Playlist', icon: 'my-music', open: 'music' },
-    {
-      id: 'search',
-      label: 'Search',
-      icon: 'search',
-      plain: true,
-      divider: true,
-      app: { key: 'rover', appId: 'rover', title: 'Rover' },
-    },
   ],
   logOffLabel: 'Log off',
   turnOffLabel: 'Turn off',

@@ -13,3 +13,7 @@
 .pic-view img { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; }
 .pic-view figcaption { font: 13px var(--font-xp); text-align: center; }
 .pic-empty { padding: 20px; color: #555; }
+
+.pic-album h2 { margin: 12px 14px 0; padding-bottom: 3px; border-bottom: 1px solid #d3e0f7; font: 400 13px var(--font-xp); }
+.pic-album .pic-grid { padding-top: 8px; }
+.pic-view figcaption a { color: #215dc6; }
